@@ -1,0 +1,18 @@
+{
+  "name": "aether-cli",
+  "version": "1.0.0",
+  "description": "AETHER — Autonomous AI coding agent powered by Gemini (no API key)",
+  "type": "module",
+  "bin": {
+    "aether": "./bin/aether.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node bin/aether.js",
+    "test": "node bin/aether.js doctor"
+  },
+  "keywords": ["ai", "cli", "agent", "gemini", "coding", "autonomous"],
+  "license": "MIT"
+}
